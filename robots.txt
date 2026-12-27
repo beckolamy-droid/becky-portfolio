@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.beckyolamide.com/sitemap.xml
+Sitemap: https://beckyolamide.com/sitemap.xml
